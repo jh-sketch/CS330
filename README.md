@@ -25,7 +25,7 @@ o	Then I built the scene one piece at a time. I started with the table and large
 
 o	The design tactics I used in this project can help me in future work because I learned how to break a big project into smaller steps. Instead of trying to solve everything at once, I can plan the main parts first, build them one at a time, and keep improving them through testing. This approach can apply to other programming projects, not just graphics, because most software problems are easier to manage when they are broken into smaller pieces.
 
-2. How do I approach developing programs?
+# 2. How do I approach developing programs?
    
 •	What new development strategies did you use while working on your 3D scene?
 
@@ -45,7 +45,7 @@ o	Each time I made a change, I rendered the scene again and checked the result. 
 o	At the beginning of the course, I was mostly focused on getting basic shapes to appear on the screen. As I moved through the milestones, my approach became more organized. I started thinking more about how the full scene should look, how the camera should move, how textures should be applied, and how lighting would affect the final render.
 o	By the final project, I was more comfortable working with OpenGL, C++, shaders, textures, materials, and transformations. I also became better at troubleshooting problems because I had to figure out why objects looked wrong, why lighting was not showing correctly, or why textures needed adjustment.
 
-3. How can computer science help me in reaching my goals?
+# 3. How can computer science help me in reaching my goals?
 
 •	How do computational graphics and visualizations give you new knowledge and skills that can be applied in your future educational pathway?
 
