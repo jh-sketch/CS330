@@ -1,3 +1,3 @@
 # CS330
 
-![Project Screenshot](project-screenshot.png)
+![Project Screenshot](project-screenshot.png.png)
