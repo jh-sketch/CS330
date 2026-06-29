@@ -2,11 +2,12 @@
 
 ![Project Screenshot](project-screenshot.png.png)
 
-Project Overview
-For my CS 330 final project, I created a 3D scene using OpenGL and C++. My scene shows a table with several real-world objects placed on it, including a game controller, popcorn can, red hat, football, shoe, screwdriver, wrench, and toy car. I chose these objects because they connect to things I like, such as gaming, football, cars, tools, and everyday items I had around me. This made the scene feel more personal instead of just looking like random shapes.
+# Project Overview
+
+I created a 3D scene using OpenGL and C++. My scene shows a table with several real-world objects placed on it, including a game controller, popcorn can, red hat, football, shoe, screwdriver, wrench, and toy car. I chose these objects because they connect to things I like, such as gaming, football, cars, tools, and everyday items I had around me. This made the scene feel more personal instead of just looking like random shapes.
 This project helped me practice computational graphics and visualization by using primitive shapes, transformations, textures, lighting, camera movement, and material settings to create a complete 3D scene.
 
-1. How do I approach designing software?
+# 1. How do I approach designing software?
    
 •	What new design skills has your work on the project helped you craft?
 
